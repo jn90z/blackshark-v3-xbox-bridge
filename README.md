@@ -16,14 +16,14 @@ Plug in the original wireless dongle. Turn the headset on and set it to 2.4 GHz 
 .\tools\Get-BlackSharkDevices.ps1
 ```
 
-The planned utility will query present Windows PnP devices and prints JSON. It does not open USB endpoints, send HID messages, edit drivers, flash firmware, or require elevation under normal Windows settings. Device-instance suffixes are omitted by default to avoid publishing serial identifiers. Output is a PnP inventory, **not** a firmware or USB descriptor dump.
+The utility queries present Windows PnP devices and prints JSON. It does not open USB endpoints, send HID messages, edit drivers, flash firmware, or require elevation under normal Windows settings. Device-instance suffixes are omitted by default to avoid publishing serial identifiers. Output is a PnP inventory, **not** a firmware or USB descriptor dump.
 
 ## Roadmap
 
 ### Phase 1 — Research and identification
 - [x] Identify target PC and Xbox SKUs and regulatory records.
 - [x] Locate related open-source projects and published protocol references.
-- [ ] Implement read-only device inventory utility.
+- [x] Implement read-only device inventory utility.
 - [ ] Run the inventory on the target hardware and confirm VID/PID and interfaces.
 - [ ] Obtain full USB descriptors and identify chipset/firmware using safe, documented read operations.
 
